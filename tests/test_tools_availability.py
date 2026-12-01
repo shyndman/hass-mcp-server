@@ -73,9 +73,23 @@ class TestListing:
         hidden = set(TOOLS) - _listed(hass)
 
         assert set(_BY_OPTION.values()) <= hidden
-        assert {"delete_device", "delete_integration", "knx_recent_telegrams"} <= hidden
-        assert not hidden & {"get_state", "call_service", "update_device", "list_backups"}
-        assert len(hidden) == 35
+        assert {
+            "create_template_entity",
+            "update_template_entity",
+            "delete_device",
+            "delete_integration",
+            "knx_recent_telegrams",
+        } <= hidden
+        assert not hidden & {
+            "get_state",
+            "call_service",
+            "update_device",
+            "list_backups",
+            "list_template_entities",
+            "get_template_entity",
+            "delete_template_entity",
+        }
+        assert len(hidden) == 37
 
     @pytest.mark.parametrize(("option", "tool"), sorted(_BY_OPTION.items()))
     def test_a_group_is_listed_once_its_option_is_on(self, option, tool):

@@ -43,6 +43,7 @@ FAILING_CALLS = {
     ),
     "system": ("render_template", {"template": "{{ 1 }}"}),
     "system_admin": ("restart_ha", {"confirm": False}),
+    "template": ("get_template_entity", {"entity_id": "sensor.nope"}),
     "traces": ("list_traces", {}),
 }
 

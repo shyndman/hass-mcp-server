@@ -29,7 +29,7 @@ Two options decide which tools a client is offered at all. A tool they withhold 
 - **Read-only mode** keeps only the tools that read: listing, searching, and fetching state, history, configuration and logs. Everything that can change something is withheld, including `call_service`.
 - **Disabled tools** switches off individual tools by name, for example `restart_ha`.
 
-A tool whose own option is off is left out of the list as well, and so are the KNX tools while KNX is not set up. On a default setup that is 35 of the 117 tools, which a client would otherwise carry in its context without being able to use them.
+A tool whose own option is off is left out of the list as well, and so are the KNX tools while KNX is not set up. On a default setup that is 37 of the 122 tools, which a client would otherwise carry in its context without being able to use them.
 
 An application that connects through the OIDC Provider can be limited further, per connection: the consent screen asks what it may do, as a level such as Look only or area by area. See [Choosing what an application may do](security.md#choosing-what-an-application-may-do). The options stay the outer limit: no choice there turns on a tool they keep off. In read-only mode the consent screen offers nothing above Read.
 

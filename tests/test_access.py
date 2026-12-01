@@ -180,7 +180,7 @@ class TestPresets:
 
     @pytest.mark.parametrize(
         ("scope", "count"),
-        [("mcp:read", 48), ("mcp:control", 52), ("mcp:configure", 87), ("mcp:admin", 117)],
+        [("mcp:read", 50), ("mcp:control", 54), ("mcp:configure", 92), ("mcp:admin", 122)],
     )
     def test_how_many_tools_each_level_offers(self, every_tool_hass, scope, count):
         assert len(_listed(every_tool_hass, _caller(scope))) == count

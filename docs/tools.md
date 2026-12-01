@@ -74,6 +74,11 @@ You do not call these yourself: the assistant picks them from what you ask. The 
 | `create_helper` | Helpers: Full | Create a new helper (input_boolean, input_number, input_text, input_select, input_datetime, input_button, counter, timer, schedule), optionally in a category and with an icon (experimental) |
 | `update_helper` | Helpers: Full | Update an existing UI-managed helper by entity ID, optionally changing its icon (experimental) |
 | `delete_helper` | Helpers: Full | Delete a UI-managed helper by entity ID (experimental) |
+| `list_template_entities` | Helpers: Read | List state-based template entities created via the UI config-entry helper flow, optionally filtered by template type |
+| `get_template_entity` | Helpers: Read | Get the stored configuration of a UI-managed template entity by entity ID |
+| `create_template_entity` | Helpers: Full | Create a state-based template entity via the UI config-entry helper flow, optionally in a category (requires "Enable template rendering") |
+| `update_template_entity` | Helpers: Full | Update an existing UI-managed template entity's fields and optional category by entity ID (requires "Enable template rendering") |
+| `delete_template_entity` | Helpers: Full | Delete a UI-managed template entity by entity ID |
 
 ### Categories
 

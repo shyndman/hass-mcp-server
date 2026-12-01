@@ -166,10 +166,12 @@ _OPTION_BY_MODULE = {
     "integrations": "integration_management",
 }
 _OPTION_BY_TOOL = {
+    "create_template_entity": "template_rendering",
     "delete_device": "integration_management",
     "get_camera_image": "camera_image_access",
     "get_image_file": "image_file_access",
     "render_template": "template_rendering",
+    "update_template_entity": "template_rendering",
 }
 
 
@@ -289,5 +291,6 @@ from . import (  # noqa: E402
     statistics,  # noqa: F401
     system,  # noqa: F401
     system_admin,  # noqa: F401
+    template,  # noqa: F401
     traces,  # noqa: F401
 )

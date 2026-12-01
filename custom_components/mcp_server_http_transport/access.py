@@ -288,6 +288,11 @@ _TOOLS_BY_AREA: dict[str, tuple[str, ...]] = {
         "create_helper",
         "update_helper",
         "delete_helper",
+        "list_template_entities",
+        "get_template_entity",
+        "create_template_entity",
+        "update_template_entity",
+        "delete_template_entity",
     ),
     REGISTRIES: (
         "list_areas",
