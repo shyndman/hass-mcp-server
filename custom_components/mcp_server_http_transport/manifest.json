@@ -2,14 +2,14 @@
   "domain": "mcp_server_http_transport",
   "name": "MCP Server (HTTP Transport)",
   "after_dependencies": ["recorder", "lovelace", "logbook", "camera", "knx", "trace", "backup"],
-  "codeowners": ["@ganhammar"],
+  "codeowners": ["@shyndman", "@ganhammar"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/ganhammar/hass-mcp-server",
+  "documentation": "https://github.com/shyndman/hass-mcp-server",
   "integration_type": "service",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/ganhammar/hass-mcp-server/issues",
+  "issue_tracker": "https://github.com/shyndman/hass-mcp-server/issues",
   "requirements": ["python-dateutil>=2.9.0"],
   "single_config_entry": true,
-  "version": "2.2.0"
+  "version": "2.3.0"
 }
